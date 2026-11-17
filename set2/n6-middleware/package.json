@@ -1,0 +1,15 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Students API with custom middleware",
+  "author": "Leomhel P. Anthwal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
