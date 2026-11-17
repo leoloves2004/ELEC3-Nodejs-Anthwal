@@ -39,7 +39,8 @@ async function handleRoutes(request, response) {
 
     if (request.method === "POST" && id === null) {
         const data = await readJsonBody(request);
-        const student = { id: nextId++, ...validateStudent(data) };
+        const validData = validateStudent(data);
+        const student = { id: nextId++, ...validData };
         students.push(student);
         return sendJson(response, 201, student);
     }
