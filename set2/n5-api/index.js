@@ -8,7 +8,6 @@ Date: November 18, 2026
 const http = require("node:http");
 const { readJsonBody, validateStudent } = require("./validation");
 
-// Data is kept in memory and resets when the server restarts.
 const students = [
     { id: 1, name: "Leomhel P. Anthwal", section: "IV-BSIT C", average: 90 },
     { id: 2, name: "Juan Cruz", section: "IV-BSIT C", average: 85 },

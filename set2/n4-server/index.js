@@ -7,7 +7,7 @@ Date: November 18, 2026
 
 const http = require("node:http");
 
-// Match the pathname so query strings do not change the selected page.
+
 const server = http.createServer((request, response) => {
     const pathname = new URL(request.url, "http://localhost:8000").pathname;
     let title;

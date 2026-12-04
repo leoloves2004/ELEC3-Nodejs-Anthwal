@@ -9,7 +9,7 @@ const http = require("node:http");
 const { readJsonBody, validateStudent } = require("./validation");
 const { logger, jsonContentType } = require("./middleware");
 
-// Data is kept in memory and resets when the server restarts.
+
 const students = [
     { id: 1, name: "Leomhel P. Anthwal", section: "IV-BSIT C", average: 90 },
     { id: 2, name: "Juan Cruz", section: "IV-BSIT C", average: 85 },
@@ -88,3 +88,6 @@ if (require.main === module) {
 }
 
 module.exports = server;
+
+
+/* {"name":"Ana Reyes","section":"IV-BSIT C","average":88} */
