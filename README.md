@@ -27,17 +27,6 @@ npm start
 
 ![N1 Program Output](set1/n1-setup/screenshots/npm%20start.jpg)
 
-## Upcoming Activities
-
-- N2 – Modular Calculator
-- N3 – File Manager with fs and path
-- N4 – Basic HTTP Server
-- N5 – REST-style API
-- N6 – Middleware and API Testing
-
-
-
-
 ## N2 – Modular Calculator
 
 A command-line calculator built with Node.js using
@@ -95,3 +84,30 @@ node index.js delete sample.txt
 
 ![N3 File Manager List Output](set1/n3-file-manager/screenshots/list.jpg)
 
+
+
+## Set 2 Activities
+
+| Activity | Description | Run from the repository root |
+| --- | --- | --- |
+| [N4 - Basic HTTP Server](set2/n4-server/) | Home, about, contact, and 404 pages using http | `node set2/n4-server/index.js` |
+| [N5 - REST-style API](set2/n5-api/) | Five students CRUD endpoints with JSON validation | `node set2/n5-api/index.js` |
+| [N6 - Middleware and API Testing](set2/n6-middleware/) | Students API extended with logger and JSON middleware | `node set2/n6-middleware/index.js` |
+
+N4: http://localhost:8000/; N5: http://localhost:8001/api/students; N6: http://localhost:8002/api/students. Run each command in its own terminal and stop it with Ctrl+C. Set 2 uses only built-in Node.js modules, so no npm install is needed. Each activity also supports `npm start` from its own folder.
+
+### Check the programs
+
+From the repository root, run:
+
+```powershell
+node --test set2/verify.test.js
+```
+
+The checks cover pages and 404 responses, CRUD, JSON headers, input errors, server-generated IDs, and middleware logging. They use temporary ports and do not change the data of separately running servers. Requires Node.js 18 or newer.
+
+### Set 2 screenshot evidence
+
+Screenshots are still pending. Capture the actual runs listed in each activity's `screenshots/README.md`, then embed one image per Set 2 activity here. N4 needs four browser screenshots with the address bar visible. N6 needs all five successful endpoint screenshots from Postman or Thunder Client and the terminal logger output.
+
+Import [the N6 Postman collection](set2/n6-middleware/N6_Postman_collection.json) and run its numbered requests in order with N6 running. See the [N6 answers PDF](set2/n6-middleware/N6_answers.pdf) and [Set 2 submission checklist](set2/SUBMISSION_CHECKLIST.md).

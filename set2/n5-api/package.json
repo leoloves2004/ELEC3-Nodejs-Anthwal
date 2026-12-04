@@ -1,0 +1,15 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "In-memory students REST API",
+  "author": "Leomhel P. Anthwal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
